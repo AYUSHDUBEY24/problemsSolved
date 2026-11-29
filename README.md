@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0055-jump-game) |
 | [0079-word-search](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0079-word-search) |
+| [0128-longest-consecutive-sequence](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0162-find-peak-element) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0037-sudoku-solver](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0037-sudoku-solver) |
+| [0128-longest-consecutive-sequence](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0202-happy-number) |
@@ -305,4 +307,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0042-trapping-rain-water) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
