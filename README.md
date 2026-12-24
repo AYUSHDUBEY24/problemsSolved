@@ -149,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0029-divide-two-integers) |
 | [0136-single-number](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0231-power-of-two) |
 | [0473-matchsticks-to-square](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0473-matchsticks-to-square) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0029-divide-two-integers) |
 | [0062-unique-paths](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0062-unique-paths) |
 | [0202-happy-number](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0231-power-of-two) |
