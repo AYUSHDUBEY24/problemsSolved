@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0713-subarray-product-less-than-k](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0724-find-pivot-index) |
 | [1991-find-the-middle-index-in-array](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/1991-find-the-middle-index-in-array) |
+| [2485-find-the-pivot-integer](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/2485-find-the-pivot-integer) |
 ## Backtracking
 |  |
 | ------- |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0319-bulb-switcher) |
 | [0523-continuous-subarray-sum](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0523-continuous-subarray-sum) |
 | [1512-number-of-good-pairs](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/1512-number-of-good-pairs) |
+| [2485-find-the-pivot-integer](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/2485-find-the-pivot-integer) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
