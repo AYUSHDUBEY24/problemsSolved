@@ -199,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0062-unique-paths) |
 | [0202-happy-number](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0319-bulb-switcher) |
 | [0523-continuous-subarray-sum](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0523-continuous-subarray-sum) |
 | [1512-number-of-good-pairs](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/1512-number-of-good-pairs) |
 ## Floyd's Cycle Finding Algorithm
@@ -314,4 +315,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0128-longest-consecutive-sequence) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/AYUSHDUBEY24/problemsSolved/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
